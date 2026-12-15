@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" class="case-study-page" data-project-color="#d3b9aa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRP Mentor Outings — Ryan Herrin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400&family=Instrument+Serif:ital@1&family=Syne:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <canvas class="void" id="void"></canvas>
+
+  <nav class="nav">
+    <a href="/" class="nav__logo">RH</a>
+    <div class="nav__links">
+      <a href="/" class="nav__link">Home</a>
+      <a href="/" class="nav__link">About</a>
+      <a class="nav__link" href="assets/Ryan%20Herrin%20Resume%202026.pdf" download="Ryan Herrin Resume 2026.pdf">Resume</a>
+      <a href="/" class="nav__link">Contact</a>
+    </div>
+  </nav>
+
+  <main class="detail-page">
+
+    <a href="/#trp" class="detail-page__back">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 4l-8 8 8 8"/></svg>
+      Back to work
+    </a>
+
+    <div class="detail-page__kicker">TRP Mentor Outings: Mobile App</div>
+
+    <h1 class="detail-page__deck">
+      Mentors were logging receipts in a Notion database on their phones. I built them an app made for that.
+    </h1>
+
+    <div class="detail-page__meta">
+      <div class="detail-page__meta-item">
+        <span class="detail-page__meta-label">Role</span>
+        <span class="detail-page__meta-value">Designer &amp; Developer</span>
+      </div>
+      <div class="detail-page__meta-item">
+        <span class="detail-page__meta-label">Year</span>
+        <span class="detail-page__meta-value">2026 &mdash; Ongoing</span>
+      </div>
+      <div class="detail-page__meta-item">
+        <span class="detail-page__meta-label">Stack</span>
+        <span class="detail-page__meta-value">React Native &middot; Expo &middot; TypeScript &middot; Supabase</span>
+      </div>
+    </div>
+
+    <div class="detail-page__hero detail-page__hero--frame">
+      <img src="images/trp-hero.png" alt="TRP Mentor Outings &mdash; outings list, outing detail, and reimbursements screens" loading="lazy">
+    </div>
+
+    <div class="detail-page__intro">
+      <p>The Resilient Project is a nonprofit that pairs kids from under-resourced homes with mentors. I'm one of about 25 volunteer mentors. Every outing we take our mentee on, a ballgame or lunch or a drive to practice, gets reimbursed, which means receipts, mileage, and a lot of follow-up from the staff who cut the checks.</p>
+      <p>I'd originally set us up on a Notion database. It worked fine on a laptop, but almost everyone opened it on their phone, standing at a register with a receipt in one hand. Notion on a phone is a spreadsheet you have to pinch and zoom. Receipts got logged late or not at all, and staff ended up chasing mentors before every pay run.</p>
+      <p>So I designed and built TRP, a mobile app for iOS and Android with one job for mentors and one job for staff. It's in beta on TestFlight now, with the App Store and Google Play next. Three pieces of it below.</p>
+    </div>
+
+    <nav class="detail-page__toc" aria-label="Project sections">
+      <a href="#log" class="toc-card">
+        <span class="toc-card__number">01</span>
+        <h3 class="toc-card__title">Log It at the Register</h3>
+        <p class="toc-card__desc">An outing, its receipts, and its mileage, entered on a phone in under a minute and saved as you type.</p>
+        <span class="toc-card__cta">Jump <span class="toc-card__cta-arrow">&darr;</span></span>
+      </a>
+      <a href="#pay" class="toc-card">
+        <span class="toc-card__number">02</span>
+        <h3 class="toc-card__title">One Number Per Mentor</h3>
+        <p class="toc-card__desc">Staff see what they owe each mentor for the month and pay it in one tap, with a CSV for the bookkeeper.</p>
+        <span class="toc-card__cta">Jump <span class="toc-card__cta-arrow">&darr;</span></span>
+      </a>
+      <a href="#mentee" class="toc-card">
+        <span class="toc-card__number">03</span>
+        <h3 class="toc-card__title">Most Mentors Have One Kid</h3>
+        <p class="toc-card__desc">Nearly every mentor has one mentee, so the mentor app is a single screen.</p>
+        <span class="toc-card__cta">Jump <span class="toc-card__cta-arrow">&darr;</span></span>
+      </a>
+    </nav>
+
+    <section id="log" class="detail-page__section">
+      <div class="detail-page__section-label">01 &mdash; Log It at the Register</div>
+      <h2 class="detail-page__section-title">If it takes longer than paying, it doesn't get logged.</h2>
+      <div class="detail-page__section-body">
+        <p>The moment a mentor is most likely to log an expense is right after paying for it. So the main screen is the list of outings, grouped by month, each showing what it's worth and whether it's been paid. One button at the bottom adds a new one, sitting where a thumb already is.</p>
+        <p>An outing holds everything about that day. Each expense gets its own amount and a photo of the receipt. Mileage is one number, and the app works out the reimbursement at the rate staff set, so nobody does the math by hand. There's no save button. Every field saves when you tap away, because the most common way to leave a phone form is to lock the phone.</p>
+      </div>
+      <div class="detail-page__shot detail-page__shot--frame">
+        <img src="images/trp-mentor-log.png" alt="TRP &mdash; new outing form and outing detail with mileage reimbursement" loading="lazy">
+      </div>
+    </section>
+
+    <section id="pay" class="detail-page__section">
+      <div class="detail-page__section-label">02 &mdash; One Number Per Mentor</div>
+      <h2 class="detail-page__section-title">Staff pay people, not line items.</h2>
+      <div class="detail-page__section-body">
+        <p>The staff side had its own version of the same problem. Paying mentors out of Notion meant filtering a table by person, adding up receipts and mileage, writing a check, and then going back to mark every row.</p>
+        <p>In the app, Reimbursements opens on the current month grouped by mentor, with one total each. Expand a mentor to see their items, or mark the whole thing paid in one tap and record how it was sent. Past years stay as an archive, and the same view exports to CSV for the bookkeeper. Every mentor sees the same paid and unpaid labels on their own outings, so nobody has to ask whether a check went out.</p>
+      </div>
+      <div class="detail-page__shot detail-page__shot--frame">
+        <img src="images/trp-admin-pay.png" alt="TRP &mdash; staff reimbursements by mentor and team roster" loading="lazy">
+      </div>
+    </section>
+
+    <section id="mentee" class="detail-page__section">
+      <div class="detail-page__section-label">03 &mdash; Most Mentors Have One Kid</div>
+      <h2 class="detail-page__section-title">The first version had a tab most mentors didn't need.</h2>
+      <div class="detail-page__section-body">
+        <p>The first build gave every mentor the same tab bar staff had, with a Mentees tab to drill into. But nearly every mentor has exactly one mentee, so a whole tab to open one name was more app than they needed.</p>
+        <p>Mentors now get a single screen, with their mentee pinned at the top, their outings below, and no tab bar. Mentors with more than one kid get a short row of mentees instead. Staff keep the full navigation, since they're the ones running the program.</p>
+      </div>
+      <div class="detail-page__shot detail-page__shot--frame">
+        <img src="images/trp-single-mentee.png" alt="TRP &mdash; mentor home with assigned mentee pinned above outings" loading="lazy">
+      </div>
+    </section>
+
+    <div class="detail-page__next">
+      <div class="detail-page__next-label">Next project</div>
+      <a href="/vmware" class="detail-page__next-link">
+        VMware
+        <span class="detail-page__next-arrow">&rarr;</span>
+      </a>
+    </div>
+
+  </main>
+
+  <div class="grain"></div>
+
+  <script src="case-study.js"></script>
+
+</body>
+</html>
