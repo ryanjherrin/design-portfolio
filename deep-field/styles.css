@@ -2273,6 +2273,32 @@ html.case-study-page body::after {
   opacity: 0.3;
 }
 
+/* Long pages scroll text and screenshots under the fixed nav, so give it
+   a solid scrim instead of the home page's blend mode. */
+html.case-study-page .nav {
+  mix-blend-mode: normal;
+  background: linear-gradient(
+    to bottom,
+    var(--void) 0%,
+    var(--void) 72%,
+    rgba(5, 5, 7, 0) 100%
+  );
+}
+
+@media (max-width: 400px) {
+  .nav {
+    padding: 20px 16px;
+  }
+
+  .nav__links {
+    gap: 14px;
+  }
+
+  .nav__link {
+    font-size: 12px;
+  }
+}
+
 .detail-page {
   position: relative;
   z-index: 2;
