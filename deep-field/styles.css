@@ -52,6 +52,11 @@
   box-sizing: border-box;
 }
 
+/* width/height attributes reserve the image's space while it loads; keep its shape */
+img {
+  height: auto;
+}
+
 html, body {
   width: 100%;
   height: 100%;
