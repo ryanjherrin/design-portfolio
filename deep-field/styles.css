@@ -1551,6 +1551,24 @@ body::after {
   overflow: hidden;
 }
 
+/* Mobile app card: phones on the gradient, no browser window */
+.preview-mockups .mockup--bare {
+  background: transparent;
+}
+
+.mockup__screen--bare {
+  padding: 6% 8% 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.project__preview .mockup__screen--bare img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.45));
+}
+
 /* Future: when using real images instead of mockups */
 .project__preview img {
   width: 100%;
