@@ -2321,7 +2321,7 @@ html.case-study-page .nav {
   font-size: 12px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(232, 230, 225, 0.5);
+  color: rgba(232, 230, 225, 0.6);
   padding: 8px 0;
   transition: color 0.3s ease, gap 0.3s ease;
 }
@@ -2399,7 +2399,7 @@ html.case-study-page .nav {
   gap: 32px 48px;
   font-family: 'DM Sans', sans-serif;
   font-size: 13px;
-  color: rgba(232, 230, 225, 0.4);
+  color: rgba(232, 230, 225, 0.6);
   padding-bottom: 4px;
 }
 
@@ -2411,11 +2411,10 @@ html.case-study-page .nav {
 
 .detail-page__meta-label {
   font-family: 'Syne', sans-serif;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  opacity: 0.6;
 }
 
 .detail-page__meta-value {
@@ -2556,7 +2555,7 @@ html.case-study-page .nav {
 .toc-card__desc {
   font-size: 13px;
   line-height: 1.55;
-  color: rgba(232, 230, 225, 0.55);
+  color: rgba(232, 230, 225, 0.65);
   flex: 1;
 }
 
@@ -2566,7 +2565,7 @@ html.case-study-page .nav {
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(232, 230, 225, 0.4);
+  color: rgba(232, 230, 225, 0.6);
   margin-top: 8px;
   display: flex;
   align-items: center;
@@ -2598,7 +2597,7 @@ html.case-study-page .nav {
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: rgba(232, 230, 225, 0.4);
+  color: rgba(232, 230, 225, 0.6);
   margin-bottom: 14px;
 }
 
@@ -2661,7 +2660,7 @@ html.case-study-page .nav {
   font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(232, 230, 225, 0.4);
+  color: rgba(232, 230, 225, 0.6);
 }
 
 .detail-page__shot-pair-caption strong {
@@ -2772,7 +2771,7 @@ html.case-study-page .nav {
   border-top: 1px solid rgba(232, 230, 225, 0.08);
   text-align: center;
   font-size: 13.5px;
-  color: rgba(232, 230, 225, 0.45);
+  color: rgba(232, 230, 225, 0.6);
 }
 
 .pipeline-diagram__footnote strong {
@@ -2845,7 +2844,7 @@ html.case-study-page .nav {
   font-size: 11px;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: rgba(232, 230, 225, 0.4);
+  color: rgba(232, 230, 225, 0.6);
   margin-bottom: 14px;
 }
 
