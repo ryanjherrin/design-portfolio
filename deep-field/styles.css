@@ -1557,16 +1557,28 @@ body::after {
 }
 
 .mockup__screen--bare {
-  padding: 6% 8% 0;
-  align-items: center;
-  justify-content: center;
+  position: relative;
+  padding: 0;
 }
 
+/* Phones run off the bottom on purpose so the screens stay big */
 .project__preview .mockup__screen--bare img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.45));
+  position: absolute;
+  top: 14%;
+  left: 50%;
+  width: 88%;
+  height: auto;
+  transform: translateX(-50%);
+  object-fit: initial;
+  filter: drop-shadow(0 30px 60px rgba(0, 0, 0, 0.55));
+}
+
+/* Narrow cards: zoom in so the middle phone is readable */
+@media (max-width: 768px) {
+  .project__preview .mockup__screen--bare img {
+    top: 10%;
+    width: 160%;
+  }
 }
 
 /* Future: when using real images instead of mockups */
